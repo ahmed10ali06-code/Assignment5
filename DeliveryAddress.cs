@@ -12,6 +12,7 @@ namespace Assignment5
         public string City { get; set; }
         public DeliveryAddress(string city1, string Street1, int BuildingNumber1)
         {
+
             City = city1;
             Street = Street1;
             BuildingNumber = BuildingNumber1;
