@@ -12,6 +12,7 @@ namespace Assignment5
         {
             get
             {
+
                 if (index >= 0 && index < shipments.Length)
                 {
                     return shipments[index];
