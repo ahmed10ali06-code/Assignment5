@@ -23,7 +23,7 @@
             //Console.WriteLine(address1.GetFullAddress());
             #endregion
 
-            #region Q7
+            #region Q6
             DeliveryCenter deliveryCenter = new DeliveryCenter();
             for (int i = 0; i < 3; i++)
             {

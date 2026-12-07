@@ -78,7 +78,11 @@ namespace Assignment5
 
             }
         }
-        public DeliveryAddress Destination { get; set; }
+        public DeliveryAddress Destination
+        {
+            get { return destination; }
+            set { destination = value; }
+        }
         public decimal EstimatedCost
         {
             get { return deliveryFee + (decimal)(weight * 5); }
